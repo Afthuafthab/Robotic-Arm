@@ -1,0 +1,11 @@
+opencv-python
+numpy
+adafruit-circuitpython-pca9685
+adafruit-blinka
+flask
+cmake
+dlib
+face_recognition
+Pillow
+playsound==1.2.2
+pygame
